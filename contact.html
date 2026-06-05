@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopKart — Contact</title>
+    <meta name="description" content="Contact page for demo project." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="contact">
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="logo" href="index.html" aria-label="ShopKart home">
+        
+          <img src="/assets/img/products-real/logo.png" width="50px">
+          <span class="logo-text">ShopKart</span>
+        </a>
+
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Shop</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link is-active" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+            <span aria-hidden="true">◐</span>
+          </button>
+          <a class="pill" href="cart.html" aria-label="Cart">
+            Cart <span class="badge" id="cart-count">0</span>
+          </a>
+          <a class="pill" id="nav-auth" href="login.html">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="page-head">
+          <div>
+            <h1>Contact</h1>
+            <p class="muted">Send a message (demo form).</p>
+          </div>
+        </div>
+
+        <div class="content-grid">
+          <form class="card" id="contact-form" style="padding:16px">
+            <h2>Message</h2>
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Name</span>
+                <input name="name" required placeholder="Your name" />
+              </label>
+              <label class="field">
+                <span class="field-label">Email</span>
+                <input name="email" type="email" required placeholder="you@example.com" />
+              </label>
+              <label class="field field-wide">
+                <span class="field-label">Message</span>
+                <textarea name="message" rows="5" required placeholder="Write your message..."></textarea>
+              </label>
+            </div>
+            <br><br>
+            <div class="notice" id="contact-notice" hidden></div>
+            <button class="btn btn-primary" type="submit">Send</button>
+            
+          </form>
+
+          <section class="card" style="padding:16px">
+            <h2>Support</h2>
+            <div class="kv">
+              <div class="kv-row">
+                <div class="muted">Email</div>
+                <div>support@shopkart.local</div>
+              </div>
+              <div class="kv-row">
+                <div class="muted">Phone</div>
+                <div>+91 90000 00000</div>
+              </div>
+              <div class="kv-row">
+                <div class="muted">Hours</div>
+                <div>24×7 </div>
+              </div>
+            </div>
+            <div class="actions-row">
+              <a class="btn btn-ghost" href="products.html">Shop</a>
+              <a class="btn btn-primary" href="login.html">Login</a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">ShopKart</div>
+          <p class="muted">A modern static clothes shopping website.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="orders.html">Orders</a>
+          <a href="profile.html">Profile</a>
+        </div>
+
+        <div class="footer-note muted">
+          © <span id="year"></span> Malar Mozhi M. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

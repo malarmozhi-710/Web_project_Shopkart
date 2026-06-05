@@ -1,0 +1,119 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopKart - Modern Clothes Store</title>
+    <meta name="description" content="A modern multi-page clothes shopping demo site (static HTML/CSS/JS)." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="logo" href="index.html" aria-label="ShopKart home">
+          <img src="/assets/img/products-real/logo.png" width="50px">
+          <span class="logo-text">ShopKart</span>
+        </a>
+
+        <nav class="nav">
+          <a class="nav-link is-active" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Shop</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+           <span aria-hidden="true">◐</span>
+          </button>
+          <a class="pill" href="cart.html" aria-label="Cart">
+            Cart <span class="badge" id="cart-count">0</span>
+          </a>
+          <a class="pill" id="nav-auth" href="login.html">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="chip">New season - Big deals</div>
+            <h1>Modern clothes. Fast checkout. Fast delivery</h1>
+            <p>
+           Discover stylish, high-quality clothing designed for comfort, confidence, and everyday elegance.
+Shop the latest trends at affordable prices and upgrade your wardrobe with timeless fashion.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="products.html">Shop Now</a>
+       
+            </div>
+            <div class="hero-meta">
+              <div class="meta-item"><span class="dot"></span> Free returns</div>
+              <div class="meta-item"><span class="dot"></span> Secure payments</div>
+              <div class="meta-item"><span class="dot"></span> 24/7 support</div>
+            </div>
+          </div>
+
+          <div class="hero-card" role="img" aria-label="Fashion collage card">
+            
+            <div class="hero-card-top">
+               <img src="/assets/img/products-real/front.png" width="500px"> 
+            <div class="hero-card-bottom">
+              <div class="hero-swatch"></div>
+              <div class="hero-swatch"></div>
+              <div class="hero-swatch"></div>
+              <div class="hero-swatch"></div>
+            </div>
+          </div>
+        </div>
+        
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Shop by category</h2>
+            <a class="link" href="products.html">View all</a>
+          </div>
+          <div class="category-grid" id="category-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Featured products</h2>
+            <a class="link" href="products.html">Explore shop</a>
+          </div>
+          <div class="product-grid" id="featured-grid"></div>
+        </div>
+      </section>
+
+    </main>
+
+     <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">ShopKart</div>
+          <p class="muted">A modern static clothes shopping website.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="orders.html">Orders</a>
+          <a href="profile.html">Profile</a>
+        </div>
+
+        <div class="footer-note muted">
+          © <span id="year"></span> Malar Mozhi M. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

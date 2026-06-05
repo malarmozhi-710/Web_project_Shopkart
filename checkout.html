@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopKart — Checkout</title>
+    <meta name="description" content="Checkout." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="checkout">
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="logo" href="index.html" aria-label="ShopKart home">
+          
+          <img src="/assets/img/products-real/logo.png" width="50px">
+          <span class="logo-text">ShopKart</span>
+        </a>
+
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Shop</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+            <span aria-hidden="true">◐</span>
+          </button>
+          <a class="pill" href="cart.html" aria-label="Cart">
+            Cart <span class="badge" id="cart-count">0</span>
+          </a>
+          <a class="pill" id="nav-auth" href="login.html">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="page-head">
+          <div>
+            <h1>Checkout</h1>
+            <p class="muted">Shipping details and payment (demo).</p>
+          </div>
+          <div class="page-head-actions">
+            <a class="btn btn-ghost" href="cart.html">Back to cart</a>
+          </div>
+        </div>
+
+        <div class="checkout-layout">
+          <form class="card" id="checkout-form">
+            <h2>Shipping</h2>
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Full name</span>
+                <input name="name" required placeholder="Your name" />
+              </label>
+              <label class="field">
+                <span class="field-label">Phone</span>
+                <input name="phone" required inputmode="tel" placeholder="10-digit number" />
+              </label>
+              <label class="field field-wide">
+                <span class="field-label">Address</span>
+                <input name="address" required placeholder="House, street, area" />
+              </label>
+              <label class="field">
+                <span class="field-label">City</span>
+                <input name="city" required placeholder="City" />
+              </label>
+              <label class="field">
+                <span class="field-label">Pincode</span>
+                <input name="pincode" required inputmode="numeric" placeholder="6 digits" />
+              </label>
+            </div>
+
+            <h2 class="mt">Payment (demo)</h2>
+            <div class="form-grid">
+              <label class="field field-wide">
+                <span class="field-label">Payment method</span>
+                <select name="payment" required>
+                  <option value="UPI">UPI</option>
+                  <option value="Card">Card</option>
+                  <option value="COD">Cash on Delivery</option>
+                </select>
+              </label>
+              <label class="field field-wide">
+                <span class="field-label">Notes</span>
+                <input name="notes" placeholder="Any delivery instruction (optional)" />
+              </label>
+            </div>
+
+            <div class="notice" id="checkout-notice" hidden></div>
+            <button class="btn btn-primary btn-block" type="submit">Place order</button>
+            <div class="muted small">This is a demo: no real payment is processed.</div>
+          </form>
+
+          <aside class="card summary" aria-label="Order summary">
+            <h2>Summary</h2>
+            <div class="summary-row">
+              <span class="muted">Items</span>
+              <span id="chk-items">0</span>
+            </div>
+            <div class="summary-row">
+              <span class="muted">Subtotal</span>
+              <span id="chk-subtotal">₹0</span>
+            </div>
+            <div class="summary-row">
+              <span class="muted">Shipping</span>
+              <span id="chk-shipping">₹0</span>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Total</span>
+              <span id="chk-total">₹0</span>
+            </div>
+            <a class="btn btn-ghost btn-block" href="orders.html">View orders</a>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+     <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">ShopKart</div>
+          <p class="muted">A modern static clothes shopping website.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="orders.html">Orders</a>
+          <a href="profile.html">Profile</a>
+        </div>
+
+        <div class="footer-note muted">
+          © <span id="year"></span> Malar Mozhi M. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopKart — About</title>
+    <meta name="description" content="About ShopKart and the developer." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+
+  <body data-page="about">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="logo" href="index.html">
+          
+          <img src="/assets/img/products-real/logo.png" width="50px">
+          <span class="logo-text">ShopKart</span>
+        </a>
+
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Shop</a>
+          <a class="nav-link is-active" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle">◐</button>
+          <a class="pill" href="cart.html">
+            Cart <span class="badge" id="cart-count">0</span>
+          </a>
+          <a class="pill" href="login.html">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="section">
+      <div class="container">
+
+        <div class="page-head">
+          <div>
+            <h1>About ShopKart</h1>
+            <p class="muted">Building modern and user-friendly shopping experiences.</p>
+          </div>
+        </div>
+
+        <div class="content-grid">
+
+          <!-- ABOUT PROJECT -->
+          <section class="card" style="padding:20px">
+            <h2>About This Project</h2>
+            <p>
+              ShopKart is a modern e-commerce web application designed to simulate a real-world online shopping experience. 
+              This project focuses on building a clean, responsive, and user-friendly interface inspired by popular platforms.
+            </p>
+            <p>
+              It demonstrates essential frontend development concepts including multi-page navigation, cart management, 
+              and dynamic data handling using localStorage.
+            </p>
+          </section>
+
+          <!-- FEATURES -->
+          <section class="card" style="padding:20px">
+            <h2>Key Features</h2>
+            <ul class="list">
+              <li>Responsive design for mobile, tablet, and desktop</li>
+              <li>Product listing and detailed product pages</li>
+              <li>Shopping cart and checkout system</li>
+              <li>User login and registration (demo-based)</li>
+              <li>Order tracking and profile management</li>
+            </ul>
+          </section>
+
+          <!-- ABOUT ME -->
+          <section class="card" style="padding:20px">
+            <h2>About Me</h2>
+            <p>
+              I am an aspiring web developer passionate about creating interactive and responsive web applications. 
+              I have completed the Responsive Web Design Certification and developed this project as part of my learning journey.
+            </p>
+            <p>
+              My focus is on frontend development, and I enjoy building clean UI designs with strong user experience principles.
+            </p>
+          </section>
+
+          <!-- SKILLS -->
+          <section class="card" style="padding:20px">
+            <h2>Skills Used</h2>
+            <ul class="list">
+              <li>HTML5 & CSS3</li>
+              <li>Responsive Web Design</li>
+              <li>JavaScript (Basic)</li>
+              <li>LocalStorage for data handling</li>
+              <li>UI/UX Design principles</li>
+            </ul>
+          </section>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">ShopKart</div>
+          <p class="muted">A modern static clothes shopping website.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="orders.html">Orders</a>
+          <a href="profile.html">Profile</a>
+        </div>
+
+        <div class="footer-note muted">
+          © <span id="year"></span> Malar Mozhi M. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+
+  </body>
+</html>

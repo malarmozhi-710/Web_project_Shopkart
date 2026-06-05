@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopKart — Shop</title>
+    <meta name="description" content="Browse clothes: search, filter, sort, and add to cart." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="products">
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="logo" href="index.html" aria-label="ShopKart home">
+         
+          <img src="/assets/img/products-real/logo.png" width="50px">
+          <span class="logo-text">ShopKart</span>
+        </a>
+
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link is-active" href="products.html">Shop</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+            <span aria-hidden="true">◐</span>
+          </button>
+          <a class="pill" href="cart.html" aria-label="Cart">
+            Cart <span class="badge" id="cart-count">0</span>
+          </a>
+          <a class="pill" id="nav-auth" href="login.html">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="page-head">
+          <div>
+            <h1>Shop</h1>
+            <p class="muted">Search, filter, sort — then add to cart.</p>
+          </div>
+          <div class="page-head-actions">
+            <a class="btn btn-ghost" href="cart.html">Go to cart</a>
+          </div>
+        </div>
+
+        <div class="filters">
+          <label class="field">
+            <span class="field-label">Search</span>
+            <input id="q" type="search" placeholder="Try: hoodie, denim, kurta..." autocomplete="off" />
+          </label>
+
+          <label class="field">
+            <span class="field-label">Category</span>
+            <select id="category">
+              <option value="">All</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span class="field-label">Sort</span>
+            <select id="sort">
+              <option value="featured">Featured</option>
+              <option value="price_asc">Price: Low to High</option>
+              <option value="price_desc">Price: High to Low</option>
+              <option value="rating_desc">Rating</option>
+              <option value="newest">Newest</option>
+            </select>
+          </label>
+
+          <div class="filter-actions">
+            <button class="btn btn-primary" id="apply" type="button">Apply</button>
+            <button class="btn btn-ghost" id="reset" type="button">Reset</button>
+          </div>
+        </div>
+
+        <div class="notice" id="products-notice" hidden></div>
+        <div class="product-grid" id="products-grid"></div>
+      </div>
+    </main>
+ <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">ShopKart</div>
+          <p class="muted">A modern static clothes shopping website.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="orders.html">Orders</a>
+          <a href="profile.html">Profile</a>
+        </div>
+
+        <div class="footer-note muted">
+          © <span id="year"></span> Malar Mozhi M. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

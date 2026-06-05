@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopKart — Register</title>
+    <meta name="description" content="Create an account on ShopKart." />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="register">
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="logo" href="index.html" aria-label="ShopKart home">
+              <img src="/assets/img/products-real/logo.png" width="50px">
+          <span class="logo-text">ShopKart</span>
+        </a>
+
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="products.html">Shop</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+            <span aria-hidden="true">◐</span>
+          </button>
+          <a class="pill" href="cart.html" aria-label="Cart">
+            Cart <span class="badge" id="cart-count">0</span>
+          </a>
+          <a class="pill" id="nav-auth" href="login.html">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="section auth-shell">
+      <div class="container auth-grid">
+        <section class="auth-side">
+          <div class="chip">New here?</div>
+          <h1>Create your account</h1>
+          <p class="muted">This demo saves users locally in your browser (localStorage).</p>
+        </section>
+
+        <form class="card auth-card" id="register-form" style="padding:16px">
+          <h2>Register</h2>
+          <label class="field">
+            <span class="field-label">Full name</span>
+            <input type="text" name="name" required placeholder="Your name" autocomplete="name" />
+          </label>
+          <label class="field">
+            <span class="field-label">Email</span>
+            <input type="email" name="email" required placeholder="you@example.com" autocomplete="email" />
+          </label>
+          <label class="field">
+            <span class="field-label">Password</span>
+            <input type="password" name="password" required placeholder="Min 6 characters" autocomplete="new-password" />
+          </label>
+          <div class="notice" id="register-notice" hidden></div>
+          <button class="btn btn-primary btn-block" type="submit">Create account</button>
+          <div class="muted small">Already have an account? <a class="link" href="login.html">Sign in</a></div>
+        </form>
+      </div>
+    </main>
+
+   <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">ShopKart</div>
+          <p class="muted">A modern static clothes shopping website.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="orders.html">Orders</a>
+          <a href="profile.html">Profile</a>
+        </div>
+
+        <div class="footer-note muted">
+          © <span id="year"></span> Malar Mozhi M. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+

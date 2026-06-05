@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Exam System</title>
+</head>
+<body>
+
+  <h2>Online Exam</h2>
+
+  <div id="quiz"></div>
+  <button onclick="nextQuestion()">Next</button>
+
+  <script>
+    const questions = [
+      {
+        question: "1. What is 1 + 1?",
+        options: ["1", "2", "3", "4"],
+        answer: "2"
+      },
+      {
+        question: "2. What is 5 + 3?",
+        options: ["6", "7", "8", "9"],
+        answer: "8"
+      },
+      {
+        question: "3. What is 10 - 4?",
+        options: ["5", "6", "7", "8"],
+        answer: "6"
+      }
+    ];
+
+    let index = 0;
+    let score = 0;
+
+    function loadQuestion() {
+      let q = questions[index];
+      let html = `<h3>${q.question}</h3>`;
+
+      q.options.forEach(option => {
+        html += `
+          <input type="radio" name="option" value="${option}"> ${option}<br>
+        `;
+      });
+
+      document.getElementById("quiz").innerHTML = html;
+    }
+
+    function nextQuestion() {
+      let selected = document.querySelector('input[name="option"]:checked');
+
+      if (selected) {
+        if (selected.value === questions[index].answer) {
+          score++;
+        }
+      }
+
+      index++;
+
+      if (index < questions.length) {
+        loadQuestion();
+      } else {
+        document.getElementById("quiz").innerHTML = `
+          <h3>Exam Finished!</h3>
+          <p>Your Score: ${score} / ${questions.length}</p>
+        `;
+        document.querySelector("button").style.display = "none";
+      }
+    }
+
+    loadQuestion();
+  </script>
+
+</body>
+</html>
